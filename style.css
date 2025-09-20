@@ -1,0 +1,242 @@
+/* === Global === */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+h1, h2 {
+    text-align: center !important;
+    margin: 20px 0;
+    color: #34495e;
+}
+
+/* === Container === */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* === Card Style === */
+.card {
+    background: #fff;
+    padding: 20px;
+    margin: 15px 0 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* === List === */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center; /* Biar isinya rata tengah */
+}
+
+li, .card ul li {
+    background: #ecf0f1;
+    margin: 8px auto;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    max-width: 90%;
+}
+
+/* === Buttons & Links === */
+a, button {
+    background: #3498db;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s ease;
+    border: none;
+    cursor: pointer;
+}
+
+a:hover, button:hover {
+    background: #2980b9;
+}
+
+/* Tombol merah untuk hapus */
+a.hapus, .btn-hapus {
+    background: #e74c3c;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+a.hapus:hover, .btn-hapus:hover {
+    background: #c0392b;
+}
+
+/* Tombol hijau untuk selesai */
+a.selesai, .btn-selesai {
+    background: #27ae60;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+a.selesai:hover, .btn-selesai:hover {
+    background: #1e8449;
+}
+
+/* Tombol umum */
+.btn {
+    background: #3498db;
+    color: white;
+    padding: 8px 14px;
+    margin-right: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.2s;
+    font-size: 14px;
+}
+.btn:hover {
+    background: #2980b9;
+}
+
+.btn-secondary {
+    background: #95a5a6;
+}
+.btn-secondary:hover {
+    background: #7f8c8d;
+}
+
+/* === Forms === */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* === Alert === */
+.card.alert, .alert {
+    background: #ff4d4d;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.card.alert h2, .alert h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+/* === Tabel umum === */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 15px 0;
+    font-size: 15px;
+    text-align: left;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #3498db;
+    color: white;
+}
+
+.table thead tr:hover {
+    background: #3498db !important; /* warna header tetap biru */
+}
+
+.table th, .table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.table tbody tr:hover {
+    background: #f4f6f7;
+}
+
+.table tr:hover {
+    background: #f2f2f2;
+}
+
+.alert-row {
+    background: #fce4e4 !important;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* === Action Buttons === */
+.action-buttons {
+    margin-bottom: 15px;
+}
+
+.list-item {
+    background: #ecf0f1;
+    margin: 8px auto;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    max-width: 90%;
+}
+
+/* Bungkus tabel agar bisa scroll horizontal kalau kepanjangan */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto; /* horizontal & vertikal otomatis */
+}
+
+/* Tabel tetap rapi */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.aksi-buttons {
+    display: flex;       /* susun tombol horizontal */
+    gap: 5px;            /* jarak antar tombol */
+    justify-content: flex-start; /* tombol rata kiri, bisa diganti center */
+    flex-wrap: wrap;     /* jika layar kecil, tombol pindah baris tapi rapi */
+}
+
+.aksi-buttons .btn-selesai,
+.aksi-buttons .btn-hapus {
+    flex: 0 0 auto; /* tombol menyesuaikan ukuran tulisan */
+    white-space: nowrap; /* teks tombol tetap di satu baris */
+}

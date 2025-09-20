@@ -1,0 +1,119 @@
+[
+    {
+        "mata_kuliah": "Algoritma dan Struktur Data",
+        "hari": "Monday",
+        "jam_mulai": "08:45",
+        "jam_selesai": "10:25",
+        "ruangan": "Gedung F FILKOM - F3.16",
+        "dosen": "Bayu Rahayudi, S.T., M.T.",
+        "sks": 2
+    },
+    {
+        "mata_kuliah": "Pengembangan Aplikasi Web",
+        "hari": "Monday",
+        "jam_mulai": "12:30",
+        "jam_selesai": "15:00",
+        "ruangan": "Gedung F FILKOM - F3.6",
+        "dosen": "Rizal Setya Perdana, S.Kom., M.Kom., Ph.D.",
+        "sks": 3
+    },
+    {
+        "mata_kuliah": "Etika Profesi",
+        "hari": "Monday",
+        "jam_mulai": "15:20",
+        "jam_selesai": "17:00",
+        "ruangan": "Gedung F FILKOM - F4.6",
+        "dosen": "Nurul Hidayat, S.Pd., M.Sc.",
+        "sks": 2
+    },
+    {
+        "mata_kuliah": "Pemrograman SQL",
+        "hari": "Tuesday",
+        "jam_mulai": "10:30",
+        "jam_selesai": "12:10",
+        "ruangan": "Gedung F FILKOM - F3.4",
+        "dosen": "Ir. Nanang Yudi Setiawan, ST., M.Kom.",
+        "sks": 2
+    },
+    {
+        "mata_kuliah": "Data Sains",
+        "hari": "Wednesday",
+        "jam_mulai": "07:00",
+        "jam_selesai": "09:30",
+        "ruangan": "Gedung F FILKOM - F2.5",
+        "dosen": "Niken Hendrakusma Wardani, S.Kom., M.Kom",
+        "sks": 3
+    },
+    {
+        "mata_kuliah": "Kewirausahaan",
+        "hari": "Wednesday",
+        "jam_mulai": "09:35",
+        "jam_selesai": "11:20",
+        "ruangan": "Gedung F FILKOM - F3.18",
+        "dosen": "Nurul Hidayat, S.Pd., M.Sc.",
+        "sks": 2
+    },
+    {
+        "mata_kuliah": "Pemrograman SQL",
+        "hari": "Wednesday",
+        "jam_mulai": "12:30",
+        "jam_selesai": "14:10",
+        "ruangan": "Lab Pembelajaran Gedung G - G1.4",
+        "dosen": "Ir. Nanang Yudi Setiawan, ST., M.Kom.",
+        "sks": 1
+    },
+    {
+        "mata_kuliah": "Jaringan Komputer",
+        "hari": "Wednesday",
+        "jam_mulai": "15:20",
+        "jam_selesai": "17:50",
+        "ruangan": "Gedung F FILKOM - F2.2",
+        "dosen": "Hariz Farisi, S.Kom., M.T.",
+        "sks": 3
+    },
+    {
+        "mata_kuliah": "Jaringan Komputer",
+        "hari": "Thursday",
+        "jam_mulai": "08:45",
+        "jam_selesai": "10:25",
+        "ruangan": "Lab Pembelajaran Gedung G - G1.4",
+        "dosen": "Hariz Farisi, S.Kom., M.T.",
+        "sks": 1
+    },
+    {
+        "mata_kuliah": "Dasar Pengembangan Sistem Informasi",
+        "hari": "Thursday",
+        "jam_mulai": "10:30",
+        "jam_selesai": "12:10",
+        "ruangan": "Gedung F FILKOM - F4.14",
+        "dosen": "Djoko Pramono, S.T., M.Kom.",
+        "sks": 2
+    },
+    {
+        "mata_kuliah": "Algoritma dan Struktur Data",
+        "hari": "Thursday",
+        "jam_mulai": "16:00",
+        "jam_selesai": "17:40",
+        "ruangan": "Lab Pembelajaran Gedung G - G1.2",
+        "dosen": "Bayu Rahayudi, S.T., M.T.",
+        "sks": 1
+    },
+    {
+        "mata_kuliah": "Dasar Pengembangan Sistem Informasi",
+        "hari": "Friday",
+        "jam_mulai": "08:45",
+        "jam_selesai": "10:25",
+        "ruangan": "Lab Pembelajaran Gedung G - G1.2",
+        "dosen": "Djoko Pramono, S.T., M.Kom.",
+        "sks": 1
+    },
+    {
+        "mata_kuliah": "Pengembangan Aplikasi Web",
+        "hari": "Friday",
+        "jam_mulai": "14:15",
+        "jam_selesai": "15:55",
+        "ruangan": "Lab Pembelajaran Gedung G - G1.2",
+        "dosen": "Rizal Setya Perdana, S.Kom., M.Kom., Ph.D.",
+        "sks": 1
+    }
+]
